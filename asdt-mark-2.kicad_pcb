@@ -3750,8 +3750,8 @@
 			(unit
 				(name "A")
 				(pins "26" "51" "52" "60" "56" "57" "59" "58" "55" "21" "22" "24" "25"
-					"46" "53" "44" "54" "1" "11" "45" "38" "30" "20" "47" "61" "49" "48"
-					"50" "6" "39" "23" "2" "3" "4" "5" "7" "8" "9" "10" "12" "13" "14" "15"
+					"46" "53" "44" "54" "1" "45" "11" "38" "30" "20" "47" "61" "49" "48"
+					"50" "23" "39" "6" "2" "3" "4" "5" "7" "8" "9" "10" "12" "13" "14" "15"
 					"16" "17" "18" "19" "27" "28" "29" "31" "32" "33" "34" "35" "36" "37"
 					"40" "41" "42" "43"
 				)
@@ -21733,7 +21733,7 @@
 	(footprint "Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical_SMD"
 		(layer "B.Cu")
 		(uuid "38231ffd-f639-477f-9b99-af632a47f258")
-		(at 176.5 97 180)
+		(at 181.25 102.66 180)
 		(descr "surface-mounted straight pin header, 2x05, 1.27mm pitch, double rows")
 		(tags "Surface mounted pin header SMD 2x05 1.27mm double row")
 		(property "Reference" "J5"
@@ -22414,7 +22414,7 @@
 	(footprint "ASDT_Footprints:LED-587-2086-247F-3228"
 		(layer "B.Cu")
 		(uuid "400a66a1-90f9-47f1-aa71-b99a2940c812")
-		(at 174.7 102.6 180)
+		(at 174.5 108.2 180)
 		(property "Reference" "D4"
 			(at 0 2.5 0)
 			(unlocked yes)
@@ -23249,7 +23249,7 @@
 	(footprint "Diode_SMD:D_0603_1608Metric"
 		(layer "B.Cu")
 		(uuid "87ab2999-a40e-454d-8552-f7d6db5424c1")
-		(at 179.1 102 180)
+		(at 180.4 108.3 180)
 		(descr "Diode SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "diode")
 		(property "Reference" "D5"
@@ -23931,6 +23931,440 @@
 			)
 		)
 	)
+	(footprint "Buzzer_Beeper:Buzzer_CUI_CPT-9019S-SMT"
+		(layer "B.Cu")
+		(uuid "f9d56fa4-f1ba-4969-b96d-08e980febcc5")
+		(at 177.9 94.2 180)
+		(descr "https://www.cui.com/product/resource/cpt-9019s-smt.pdf")
+		(tags "buzzer piezo")
+		(property "Reference" "LS1"
+			(at 0 5.5 0)
+			(layer "B.SilkS")
+			(uuid "b196ece4-c6d5-4e5b-a24b-087b04dbfa83")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "CPT-9019S-SMT"
+			(at 0 -5.5 0)
+			(layer "B.Fab")
+			(uuid "2ff87638-838a-4a39-8f09-1001b1b993e6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/CPT-9019S-SMT-TR_Same_Sky.pdf"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f0b2a8ee-df3d-4f5a-8ffd-539b25ab9828")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Description" "Buzzers Transducer, Externally Driven Piezo 3 V 5mA 4kHz 65dB @ 3V, 10cm Surface Mount Solder Pads"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c473d5bc-62bb-460f-8b9e-67e85e9e4398")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/CPT-9019S-SMT-TR_Same_Sky.pdf"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "fa76e41b-bb46-4847-93b6-664f475a9924")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MANUFACTURER" "Same Sky"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "cce1f4f8-36d2-4c7a-bded-2c7cabce427a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "CPT-9019S-SMT-TR"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "68805bcc-c0a5-4a5b-809e-198ccffc83d9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "PART_REV" "1.0"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0fe33131-97d5-46f3-856e-796de46f7321")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/CPT-9019S-SMT-TR/Same+Sky/view-part/"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "41ec80b7-2c3c-4a10-8f28-7c4fb3e00323")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "STANDARD" "MANUFACTURER RECOMMENDATIONS"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "472573d2-54b6-4d72-9b22-5756654b45ff")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(path "/43c51da1-563a-4e0d-ba2d-ee6db7c0cebc/47eb7997-7bd4-407a-bb35-10750f3b3569")
+		(sheetname "/MCU/")
+		(sheetfile "mcu.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start 4.6 4.6)
+			(end 4.6 2.4)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "B.SilkS")
+			(uuid "185189f8-4560-4212-be92-237d68938ebe")
+		)
+		(fp_line
+			(start 4.6 -2.4)
+			(end 4.6 -4.6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "B.SilkS")
+			(uuid "632bd63e-262d-4972-9289-699350484550")
+		)
+		(fp_line
+			(start 4.6 -4.6)
+			(end -4.6 -4.6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "B.SilkS")
+			(uuid "d387a835-175e-411c-9347-c406fb4ec6c8")
+		)
+		(fp_line
+			(start -4.6 4.6)
+			(end 4.6 4.6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "B.SilkS")
+			(uuid "57a96ea4-1475-4ac3-a4aa-6367af4afd53")
+		)
+		(fp_line
+			(start -4.6 4.6)
+			(end -4.6 2.4)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "B.SilkS")
+			(uuid "15761f87-f60b-4f94-a12b-8878745c6049")
+		)
+		(fp_line
+			(start -4.6 2.4)
+			(end -5 2.4)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "B.SilkS")
+			(uuid "10de9664-888b-4c5a-873d-36362da1d57c")
+		)
+		(fp_line
+			(start -4.6 -2.4)
+			(end -4.6 -4.6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "B.SilkS")
+			(uuid "46b2c707-d278-4128-ae80-fb3ada609f20")
+		)
+		(fp_line
+			(start 5.25 2.35)
+			(end 5.25 -2.35)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "B.CrtYd")
+			(uuid "634b3c4f-8899-4f21-ba05-5804dc9c160c")
+		)
+		(fp_line
+			(start 5.25 -2.35)
+			(end 4.75 -2.35)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "B.CrtYd")
+			(uuid "9a9b3eae-889b-4e7a-89c1-ef24c4d3c67b")
+		)
+		(fp_line
+			(start 4.75 4.75)
+			(end 4.75 2.35)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "B.CrtYd")
+			(uuid "50696cc1-fdaf-40b5-9224-81c89f3cf061")
+		)
+		(fp_line
+			(start 4.75 2.35)
+			(end 5.25 2.35)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "B.CrtYd")
+			(uuid "bf6ab812-0c33-47dc-bf1c-96c45a10d367")
+		)
+		(fp_line
+			(start 4.75 -2.35)
+			(end 4.75 -4.75)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "B.CrtYd")
+			(uuid "e47b0a18-08b6-466e-bbee-b8694c26754e")
+		)
+		(fp_line
+			(start 4.75 -4.75)
+			(end -4.75 -4.75)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "B.CrtYd")
+			(uuid "13498de8-1ed2-44b2-8b6f-a21be26cf45f")
+		)
+		(fp_line
+			(start -4.75 4.75)
+			(end 4.75 4.75)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "B.CrtYd")
+			(uuid "49724606-54bf-48dc-8623-2812ee94fc68")
+		)
+		(fp_line
+			(start -4.75 2.35)
+			(end -4.75 4.75)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "B.CrtYd")
+			(uuid "ef37be54-5df8-4501-bd74-91e658669f94")
+		)
+		(fp_line
+			(start -4.75 -2.35)
+			(end -5.25 -2.35)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "B.CrtYd")
+			(uuid "c04bd82f-2364-4164-beae-d548862a9379")
+		)
+		(fp_line
+			(start -4.75 -4.75)
+			(end -4.75 -2.35)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "B.CrtYd")
+			(uuid "db7ce557-ab5b-4caa-a290-016017bdc364")
+		)
+		(fp_line
+			(start -5.25 2.35)
+			(end -4.75 2.35)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "B.CrtYd")
+			(uuid "1e71e9d2-01d3-4ea0-ac1d-7f5f9e9bd782")
+		)
+		(fp_line
+			(start -5.25 -2.35)
+			(end -5.25 2.35)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "B.CrtYd")
+			(uuid "32ffbe80-b2a3-4adf-ae9c-21179980b9e6")
+		)
+		(fp_line
+			(start 4.5 4.5)
+			(end -3.5 4.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "f90398f3-7fd4-4011-99cb-92be73c838cb")
+		)
+		(fp_line
+			(start 4.5 -4.5)
+			(end 4.5 4.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "5ddee2dd-cf53-4cbd-8b18-e2710d8f4fbe")
+		)
+		(fp_line
+			(start -3.5 4.5)
+			(end -4.5 3.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "64b920d5-0e5d-4f16-a9bf-9998d458d746")
+		)
+		(fp_line
+			(start -4.5 3.5)
+			(end -4.5 -4.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "f7b281bf-2f7e-4c24-b70f-663f5d5fc878")
+		)
+		(fp_line
+			(start -4.5 -4.5)
+			(end 4.5 -4.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "c5155d32-d891-44f8-8d79-6764dff856d5")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(uuid "3c54a5fc-ab2e-4984-9fef-455265110a67")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(pad "1" smd rect
+			(at -4 0 180)
+			(size 2 4.2)
+			(layers "B.Cu" "B.Mask" "B.Paste")
+			(net "Net-(U5-GPIO19)")
+			(pintype "passive")
+			(uuid "49499ba0-3292-4050-ac03-b89e9100c638")
+		)
+		(pad "2" smd rect
+			(at 4 0 180)
+			(size 2 4.2)
+			(layers "B.Cu" "B.Mask" "B.Paste")
+			(net "GND")
+			(pintype "passive")
+			(uuid "7b54f3ce-86d8-4b10-94e7-026e5d8f0679")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Buzzer_Beeper.3dshapes/Buzzer_CUI_CPT-9019S-SMT.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
 	(gr_rect
 		(start 156.75 65.25)
 		(end 210.75 150.85)
@@ -24312,6 +24746,14 @@
 		(uuid "1bf481ac-d675-433a-b842-c2b2fdb1b9d7")
 	)
 	(via
+		(at 181.6 102.7)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "GND")
+		(uuid "2366e633-9b4e-44c9-8409-ba617b89334e")
+	)
+	(via
 		(at 194.6 103)
 		(size 0.45)
 		(drill 0.3)
@@ -24354,6 +24796,14 @@
 		(uuid "59e957b0-a906-4e8f-a53c-b2c5d60f5282")
 	)
 	(via
+		(at 172.4 94.2)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "GND")
+		(uuid "664e8298-7f14-4b74-99aa-9104bc18f5d3")
+	)
+	(via
 		(at 188.57 114.07)
 		(size 0.45)
 		(drill 0.3)
@@ -24389,6 +24839,14 @@
 		(uuid "7f819fb9-267d-4feb-a46f-ec326d9cbbd3")
 	)
 	(via
+		(at 181.6 105.2)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "GND")
+		(uuid "893e2dfc-344d-4b92-b972-a88ca6804184")
+	)
+	(via
 		(at 194.5 98.8)
 		(size 0.45)
 		(drill 0.3)
@@ -24414,6 +24872,14 @@
 		(free yes)
 		(net "GND")
 		(uuid "a7e5febd-ffc8-41a7-9397-85a00b7b33ef")
+	)
+	(via
+		(at 181.6 101.4)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "GND")
+		(uuid "ac42f620-ebf7-42bf-b113-7201df7cc775")
 	)
 	(via
 		(at 188.57 115.07)
@@ -24464,6 +24930,70 @@
 		(free yes)
 		(net "GND")
 		(uuid "ebb22e30-c3e4-4d8e-844c-084a06ce2fd9")
+	)
+	(segment
+		(start 183.2 101.39)
+		(end 181.61 101.39)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "23a887a0-16e9-4337-98d1-8a816e2d16c3")
+	)
+	(segment
+		(start 183.2 102.66)
+		(end 181.64 102.66)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "240bde41-0fd0-491f-a762-718e5ea90e6c")
+	)
+	(segment
+		(start 173.9 94.2)
+		(end 172.4 94.2)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "2b99e2ff-010a-4cde-97dd-9a3cd24de3c2")
+	)
+	(segment
+		(start 181.61 101.39)
+		(end 181.6 101.4)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "54b75269-2876-49fe-861d-1ef1e61d7df2")
+	)
+	(segment
+		(start 174.55 95.63)
+		(end 173.8 95.63)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "60cb4bab-3209-49bc-b59d-e286d6dc9f6e")
+	)
+	(segment
+		(start 183.2 105.2)
+		(end 181.6 105.2)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "7c87ec32-b8a0-442b-9c45-384048aa4deb")
+	)
+	(segment
+		(start 175.25 94.36)
+		(end 174.55 94.36)
+		(width 0.15)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "b431bd85-e851-4efd-ac04-5deeccbb7f01")
+	)
+	(segment
+		(start 181.64 102.66)
+		(end 181.6 102.7)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "f72dc84a-ce0e-4374-bb12-7675803db340")
 	)
 	(segment
 		(start 193.0625 109.45)
@@ -26170,6 +26700,14 @@
 		(uuid "9a2a46d3-c619-4e1d-9d88-d925db8cde67")
 	)
 	(via
+		(at 184.8 100.1)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "+3V3")
+		(uuid "a619cb8a-2b18-423a-bfeb-48650f70deae")
+	)
+	(via
 		(at 184.7 110.95)
 		(size 0.45)
 		(drill 0.3)
@@ -26224,6 +26762,22 @@
 		(layers "F.Cu" "B.Cu")
 		(net "+3V3")
 		(uuid "eb37afaa-61c8-4b10-9f46-3634d133721f")
+	)
+	(segment
+		(start 183.2 100.12)
+		(end 184.78 100.12)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "+3V3")
+		(uuid "e4977e34-80bc-4f86-9808-2161e039dc24")
+	)
+	(segment
+		(start 184.78 100.12)
+		(end 184.8 100.1)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "+3V3")
+		(uuid "e892a91b-92f7-41da-a232-87d830cbc5d7")
 	)
 	(segment
 		(start 189.97 112.117584)
@@ -26410,6 +26964,14 @@
 		(uuid "bfae2a5d-e64d-4290-b5fe-641015b42bfe")
 	)
 	(via
+		(at 179.7 110.8)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "/MCU/~{RESET}")
+		(uuid "56fd1802-8133-4292-b338-95098429247d")
+	)
+	(via
 		(at 190.091175 113.560109)
 		(size 0.45)
 		(drill 0.3)
@@ -26418,20 +26980,52 @@
 		(uuid "951d251e-8fb4-4359-aa36-d7c74294078c")
 	)
 	(segment
+		(start 178.95 110.05)
+		(end 179.7 110.8)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/MCU/~{RESET}")
+		(uuid "73d5b6a1-4cb6-4614-baae-0596b5a5c095")
+	)
+	(segment
+		(start 179.3 105.2)
+		(end 178.95 105.55)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/MCU/~{RESET}")
+		(uuid "f997ebf8-9216-41ab-95ba-35393f8ba74c")
+	)
+	(segment
+		(start 178.95 105.55)
+		(end 178.95 110.05)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/MCU/~{RESET}")
+		(uuid "f99ac01b-0c13-4d4d-a451-dba496bad466")
+	)
+	(segment
+		(start 180.2 111.3)
+		(end 179.7 110.8)
+		(width 0.15)
+		(layer "In1.Cu")
+		(net "/MCU/~{RESET}")
+		(uuid "429f392f-34cc-4420-8302-d2a70aed0593")
+	)
+	(segment
 		(start 190.091175 113.560109)
 		(end 185.466175 113.560109)
 		(width 0.15)
 		(layer "In1.Cu")
 		(net "/MCU/~{RESET}")
-		(uuid "114f1494-f935-463f-93ae-2bb457bae71b")
+		(uuid "602e638b-402c-4e2e-b554-1786f605f1cd")
 	)
 	(segment
 		(start 183.206066 111.3)
-		(end 182.7 111.3)
+		(end 180.2 111.3)
 		(width 0.15)
 		(layer "In1.Cu")
 		(net "/MCU/~{RESET}")
-		(uuid "5d682a60-5ed6-4544-a367-9c23ce538aca")
+		(uuid "63655ca9-3bad-4ea9-a723-8833efd082c8")
 	)
 	(segment
 		(start 185.466175 113.560109)
@@ -26439,7 +27033,7 @@
 		(width 0.15)
 		(layer "In1.Cu")
 		(net "/MCU/~{RESET}")
-		(uuid "6ca20ea6-07a0-4f6f-bc5d-92dee2252d04")
+		(uuid "c73c490a-342f-4c4d-8697-ead1c5f66984")
 	)
 	(segment
 		(start 182.52643 115.802166)
@@ -28092,6 +28686,62 @@
 		(uuid "a28d3b27-3d67-401e-a593-250ec7b31ccd")
 	)
 	(segment
+		(start 180.05 101.39)
+		(end 180.725 100.715)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/MCU/SWCLK")
+		(uuid "27e82557-a221-4059-8117-d9093a35168c")
+	)
+	(segment
+		(start 180.725 99.525)
+		(end 180.3 99.1)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/MCU/SWCLK")
+		(uuid "7887d973-7254-4035-ade7-e15df5d25e91")
+	)
+	(segment
+		(start 177.3 113.251871)
+		(end 176.6 113.951871)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/MCU/SWCLK")
+		(uuid "96d7b65f-9b67-45c7-b2a1-36dbf6e01d1f")
+	)
+	(segment
+		(start 177.3 99.1)
+		(end 177.3 113.251871)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/MCU/SWCLK")
+		(uuid "a74c0d41-4c19-40b4-aed3-4aacc3866f97")
+	)
+	(segment
+		(start 180.3 99.1)
+		(end 177.3 99.1)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/MCU/SWCLK")
+		(uuid "b0aad8fe-951e-44c7-be3d-f3cb8b7aa683")
+	)
+	(segment
+		(start 180.725 100.715)
+		(end 180.725 99.525)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/MCU/SWCLK")
+		(uuid "d8ed7a8a-a2a1-4199-82c1-f3afcd33304b")
+	)
+	(segment
+		(start 179.3 101.39)
+		(end 180.05 101.39)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/MCU/SWCLK")
+		(uuid "d9320f89-61ed-4c5f-98f4-7996d160f2cc")
+	)
+	(segment
 		(start 189.578831 115.52)
 		(end 186.383603 115.52)
 		(width 0.15)
@@ -28186,6 +28836,38 @@
 		(layers "F.Cu" "B.Cu")
 		(net "/MCU/SWDIO")
 		(uuid "71d27ae1-b292-49fe-9555-1a9507f6abb4")
+	)
+	(segment
+		(start 179.3 100.12)
+		(end 178.47 100.12)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/MCU/SWDIO")
+		(uuid "42adbc64-8d1e-4ae5-88df-603e88e51222")
+	)
+	(segment
+		(start 177.625 100.965)
+		(end 177.625 113.675)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/MCU/SWDIO")
+		(uuid "83949bc4-a655-4ba7-9891-30ace6acda56")
+	)
+	(segment
+		(start 178.47 100.12)
+		(end 177.625 100.965)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/MCU/SWDIO")
+		(uuid "d5f0295a-0817-44af-9f7c-61aa57a1c81e")
+	)
+	(segment
+		(start 177.625 113.675)
+		(end 177.3 114)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/MCU/SWDIO")
+		(uuid "ef4ba87f-315c-4ad3-abd6-985572b21691")
 	)
 	(segment
 		(start 183.122775 114.909998)
@@ -28554,6 +29236,22 @@
 		(layers "F.Cu" "B.Cu")
 		(net "Net-(U5-GPIO19)")
 		(uuid "80af96ee-2e0d-4ca2-bf6c-d3c92a005704")
+	)
+	(segment
+		(start 187.9 100.2)
+		(end 187.9 109.7)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "Net-(U5-GPIO19)")
+		(uuid "9b2680b4-80ee-4bf9-b55d-35951756efb6")
+	)
+	(segment
+		(start 181.9 94.2)
+		(end 187.9 100.2)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "Net-(U5-GPIO19)")
+		(uuid "f3876428-95e2-48ad-93ea-b43b3d0b6c81")
 	)
 	(segment
 		(start 189.530319 111.795)
@@ -30074,6 +30772,14 @@
 		(layers "F.Cu" "B.Cu")
 		(net "Net-(AE1-A)")
 		(uuid "8c693ee4-80c0-4b30-a2d1-6897ae67e725")
+	)
+	(segment
+		(start 176.325 96.375)
+		(end 176.09 96.61)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "unconnected-(J5-SWO{slash}TDO-Pad6)")
+		(uuid "c669ce21-d0b8-491e-8eb3-839cbbaceae5")
 	)
 	(zone
 		(net "Net-(U5-VREG_LX)")
