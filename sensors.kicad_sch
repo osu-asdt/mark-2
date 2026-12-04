@@ -3843,6 +3843,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C76934"
+			(at 179.07 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" ""
+			(at 179.07 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e480c8d7-95f5-4dc1-9047-3e4698a56b5d")
 		)
@@ -3990,6 +4012,17 @@
 				)
 			)
 		)
+		(property "Digikey" ""
+			(at 100.33 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "ab1bf9c5-23ab-423c-b3f5-cf1783883d39")
 		)
@@ -4063,7 +4096,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 166.37 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -4151,6 +4184,17 @@
 			)
 		)
 		(property "KLC_S4.2_VREG_LX" ""
+			(at 166.37 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" ""
 			(at 166.37 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -4434,6 +4478,28 @@
 			)
 		)
 		(property "KLC_S4.2_VREG_LX" ""
+			(at 97.79 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C76934"
+			(at 97.79 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" ""
 			(at 97.79 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -4808,6 +4874,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C404329"
+			(at 161.29 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" ""
+			(at 161.29 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "6"
 			(uuid "0b4263aa-2d71-47b0-9268-6adb76838362")
 		)
@@ -5146,7 +5234,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 176.53 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -5213,6 +5301,28 @@
 			)
 		)
 		(property "KLC_S4.2_VREG_LX" ""
+			(at 176.53 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C96446"
+			(at 176.53 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" ""
 			(at 176.53 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -5526,6 +5636,17 @@
 				)
 			)
 		)
+		(property "Digikey" "160-LTST-C190GKTCT-ND"
+			(at 151.13 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "76b9a088-31ac-4dc7-a526-0eb469f2da4f")
 		)
@@ -5642,6 +5763,28 @@
 			)
 		)
 		(property "KLC_S4.2_VREG_LX" ""
+			(at 187.96 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C4153167"
+			(at 187.96 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" ""
 			(at 187.96 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -5954,7 +6097,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1525"
+		(property "LCSC" "C76934"
 			(at 105.41 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -5999,6 +6142,17 @@
 			)
 		)
 		(property "KLC_S4.2_VREG_LX" ""
+			(at 105.41 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" ""
 			(at 105.41 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -6131,6 +6285,17 @@
 			)
 		)
 		(property "KLC_S4.2_VREG_LX" ""
+			(at 218.44 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" ""
 			(at 218.44 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -6417,6 +6582,28 @@
 			)
 		)
 		(property "KLC_S4.2_VREG_LX" ""
+			(at 105.41 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C76934"
+			(at 105.41 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" ""
 			(at 105.41 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -6777,6 +6964,28 @@
 			)
 		)
 		(property "KLC_S4.2_VREG_LX" ""
+			(at 101.6 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C53025794"
+			(at 101.6 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" ""
 			(at 101.6 74.93 0)
 			(hide yes)
 			(show_name no)
