@@ -2761,7 +2761,7 @@
 		(at 100.33 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "b4619f0a-63b7-4686-a119-e754cefc50a5")
+		(uuid "a89697e5-ab73-4f69-97b7-09dcf2892e1c")
 	)
 	(junction
 		(at 182.88 38.1)
@@ -2836,16 +2836,6 @@
 			(type default)
 		)
 		(uuid "05cd49e2-3fab-4db5-8ccb-4733f772a4a9")
-	)
-	(wire
-		(pts
-			(xy 97.79 46.99) (xy 97.79 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0b987433-35a4-4423-b19c-15d38d5544d4")
 	)
 	(wire
 		(pts
@@ -2969,6 +2959,16 @@
 	)
 	(wire
 		(pts
+			(xy 100.33 46.99) (xy 100.33 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b7a4706-dd07-418c-ae2f-42851010527a")
+	)
+	(wire
+		(pts
 			(xy 182.88 38.1) (xy 182.88 49.53)
 		)
 		(stroke
@@ -3069,16 +3069,6 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 45.72) (xy 100.33 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "73129b08-3844-4a36-8330-83bffbe03e51")
-	)
-	(wire
-		(pts
 			(xy 143.51 137.16) (xy 147.32 137.16)
 		)
 		(stroke
@@ -3099,7 +3089,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 46.99) (xy 100.33 59.69)
+			(xy 100.33 45.72) (xy 100.33 46.99)
 		)
 		(stroke
 			(width 0)
@@ -3126,6 +3116,16 @@
 			(type default)
 		)
 		(uuid "82bef094-f4c5-403c-a9fd-53a5a4b75a60")
+	)
+	(wire
+		(pts
+			(xy 97.79 46.99) (xy 100.33 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8423cd87-bc96-4e91-b03a-d34e228b2f6c")
 	)
 	(wire
 		(pts
@@ -3319,6 +3319,16 @@
 	)
 	(wire
 		(pts
+			(xy 97.79 48.26) (xy 97.79 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd7f837e-6cd8-4d73-8e9e-d5f5a0789adf")
+	)
+	(wire
+		(pts
 			(xy 105.41 115.57) (xy 105.41 114.3)
 		)
 		(stroke
@@ -3396,16 +3406,6 @@
 			(type default)
 		)
 		(uuid "f73167f1-b037-48fe-aa79-fe7fab6d4549")
-	)
-	(wire
-		(pts
-			(xy 97.79 46.99) (xy 100.33 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f798b79b-fca5-4263-bbb9-7b04647b3dbe")
 	)
 	(wire
 		(pts

@@ -5199,7 +5199,7 @@
 				)
 			)
 		)
-		(property "Digikey" ""
+		(property "Digikey" "ED10561-ND"
 			(at 104.14 44.45 0)
 			(hide yes)
 			(show_name no)

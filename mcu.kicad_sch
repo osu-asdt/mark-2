@@ -8071,6 +8071,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C27985144"
+			(at 255.27 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "fdc65084-7437-45a6-aae8-b8e5a21542ea")
 		)

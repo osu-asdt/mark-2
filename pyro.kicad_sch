@@ -6409,7 +6409,7 @@
 				)
 			)
 		)
-		(property "Digikey" ""
+		(property "Digikey" "ED10565-ND"
 			(at 118.11 105.41 0)
 			(hide yes)
 			(show_name no)
