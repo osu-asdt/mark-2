@@ -6916,7 +6916,7 @@
 		)
 		(uuid "28134464-c4de-4dc4-8a01-1e90697984ff")
 	)
-	(label "USB_DM"
+	(label "USB_DN"
 		(at 146.05 86.36 180)
 		(effects
 			(font
@@ -7056,7 +7056,7 @@
 		)
 		(uuid "e10f47fc-0678-4c63-b451-69061eca889a")
 	)
-	(label "USB_DM"
+	(label "USB_DN"
 		(at 55.88 83.82 0)
 		(effects
 			(font
