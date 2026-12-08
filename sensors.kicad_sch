@@ -5334,7 +5334,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_0603_1608Metric"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 162.56 138.43 0)
 			(hide yes)
 			(show_name no)
