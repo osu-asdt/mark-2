@@ -27,23 +27,13 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 85.09) (xy 166.37 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "24ee4943-be8a-4e70-b022-5c9b3e8e7c72")
-	)
-	(wire
-		(pts
 			(xy 148.59 81.28) (xy 166.37 81.28)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4996a45d-c590-463e-ba59-4db46906b25d")
+		(uuid "24ee4943-be8a-4e70-b022-5c9b3e8e7c72")
 	)
 	(wire
 		(pts
@@ -157,7 +147,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 91.44) (xy 166.37 91.44)
+			(xy 148.59 87.63) (xy 166.37 87.63)
 		)
 		(stroke
 			(width 0)
@@ -187,7 +177,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 87.63) (xy 166.37 87.63)
+			(xy 148.59 83.82) (xy 166.37 83.82)
 		)
 		(stroke
 			(width 0)
@@ -253,7 +243,7 @@
 				(justify right)
 			)
 		)
-		(pin "GNSS_TX" output
+		(pin "GNSS_TX" input
 			(at 148.59 74.93 0)
 			(uuid "002bc37c-d22e-4ddd-84c6-598e91935d29")
 			(effects
@@ -273,19 +263,9 @@
 				(justify right)
 			)
 		)
-		(pin "IMU_CS" output
-			(at 148.59 85.09 0)
-			(uuid "ed46d478-4724-4e1f-92cc-ccd367565083")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "MAG_CS" output
+		(pin "IMU_CS" input
 			(at 148.59 81.28 0)
-			(uuid "62920be1-6ef4-4ea3-a8be-057d3351c76e")
+			(uuid "ed46d478-4724-4e1f-92cc-ccd367565083")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -363,7 +343,7 @@
 				(justify right)
 			)
 		)
-		(pin "RADIO_CS" output
+		(pin "RADIO_CS" input
 			(at 148.59 55.88 0)
 			(uuid "ebdd3794-775e-4230-bb2a-d44ce544bfd5")
 			(effects
@@ -394,7 +374,7 @@
 			)
 		)
 		(pin "IMU_INT" input
-			(at 148.59 87.63 0)
+			(at 148.59 83.82 0)
 			(uuid "63cfb7ed-0925-4332-bd74-eb9ec911b975")
 			(effects
 				(font
@@ -403,8 +383,8 @@
 				(justify right)
 			)
 		)
-		(pin "BARO_CS" output
-			(at 148.59 91.44 0)
+		(pin "BARO_CS" input
+			(at 148.59 87.63 0)
 			(uuid "b4df7789-1278-414c-8f27-cf675564421b")
 			(effects
 				(font
@@ -681,7 +661,7 @@
 	)
 	(sheet
 		(at 166.37 68.58)
-		(size 20.32 24.13)
+		(size 20.32 20.32)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -707,7 +687,7 @@
 			)
 		)
 		(property "Sheetfile" "sensors.kicad_sch"
-			(at 166.37 93.2946 0)
+			(at 166.37 89.4846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -718,7 +698,7 @@
 			)
 		)
 		(pin "IMU_CS" input
-			(at 166.37 85.09 180)
+			(at 166.37 81.28 180)
 			(uuid "3f678948-676c-41d7-8e3d-70023b82dc3b")
 			(effects
 				(font
@@ -728,7 +708,7 @@
 			)
 		)
 		(pin "IMU_INT1" output
-			(at 166.37 87.63 180)
+			(at 166.37 83.82 180)
 			(uuid "8e50090c-5672-4f60-aaff-0ec0deea97a5")
 			(effects
 				(font
@@ -737,18 +717,8 @@
 				(justify left)
 			)
 		)
-		(pin "MAG_CS" input
-			(at 166.37 81.28 180)
-			(uuid "03e620e7-7e5e-40c8-b832-9255928a56cf")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "BARO_CS" input
-			(at 166.37 91.44 180)
+			(at 166.37 87.63 180)
 			(uuid "06770c9e-6d8d-48e0-98ee-9cf57e284204")
 			(effects
 				(font
