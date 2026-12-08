@@ -1,0 +1,125 @@
+(footprint "AC33154-1T"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -5.5 9.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "ed996ff7-0ef7-410c-835f-5710fa79bb41")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "AC33154-1T"
+		(at -3 -9 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "f1830a73-2a54-4153-9cd3-2435788001d0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.antennacompany.com/wp-content/uploads/datasheet/AC33154-1T-ds.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "da9371ab-2261-4515-85ce-057ba3708426")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "780b0f5f-22ec-46a1-bc46-dba2704702b5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -7.7 -7.7)
+		(end 7.7 7.7)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "fbe0bbd4-6036-446e-8ae4-5e9b7ee43af8")
+	)
+	(fp_rect
+		(start -7.75 -7.75)
+		(end 7.75 7.75)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "f72f062e-54a8-4378-8641-ae307261d575")
+	)
+	(fp_rect
+		(start -7.5 -7.5)
+		(end 7.5 7.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "ac016a85-56d1-4e53-8fa4-ff91ef1c0320")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "6cfe50fa-8bd4-4499-a110-f5250420a5fa")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 -1)
+		(size 1.5 1.5)
+		(drill 1.04)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "da59f9f2-092e-4eb4-bcfa-d4f7156e219a")
+		(padstack
+			(mode front_inner_back)
+			(layer "Inner"
+				(shape circle)
+				(size 1.5 1.5)
+				(zone_connect -1)
+			)
+			(layer "B.Cu"
+				(shape circle)
+				(size 1.8 1.8)
+				(zone_connect -1)
+			)
+		)
+	)
+	(embedded_fonts no)
+)

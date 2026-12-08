@@ -6328,7 +6328,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ASDT_Footprints:AC33154-1T"
 			(at 229.87 106.68 0)
 			(hide yes)
 			(show_name no)
