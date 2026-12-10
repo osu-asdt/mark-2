@@ -7,7 +7,7 @@
 		(at -5.5 9.5 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "d189c30f-d416-464a-9d67-0c594327f937")
+		(uuid "df2f3226-f8c1-4ea6-87b1-1201e3d12746")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,7 @@
 		(at -3 -9 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "8e9e49a8-7ecb-46f5-8efa-6fa94a05478e")
+		(uuid "7fd20aac-442b-411c-8b68-922008528968")
 		(effects
 			(font
 				(size 1 1)
@@ -32,7 +32,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "657fce74-a794-4675-a7ae-0b31ac0cceb5")
+		(uuid "f2ba724a-7be2-463d-8294-061669a6ec71")
 		(effects
 			(font
 				(size 1 1)
@@ -45,7 +45,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "34885d65-b982-42e2-b600-a3dd6e811b91")
+		(uuid "a68c1172-26ae-4d8c-b464-c099e95fb1bd")
 		(effects
 			(font
 				(size 1 1)
@@ -64,7 +64,7 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "ca623abb-9505-4bbb-9edf-a55db2545eff")
+		(uuid "fc936c59-66be-4bfa-a6fa-8bc36b136461")
 	)
 	(fp_rect
 		(start -7.75 -7.75)
@@ -75,7 +75,7 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "1228cc7f-0025-4cf7-8083-b54a3903da16")
+		(uuid "cc77970d-b933-4f87-bd74-28e4bc1748c3")
 	)
 	(fp_rect
 		(start -7.5 -7.5)
@@ -86,13 +86,13 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "a10a832a-db07-4906-8af3-76c97ce421c6")
+		(uuid "294c2750-4394-4341-be60-d9fef4b2bca1")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "52e751ad-a24f-4245-b495-a2fbc00f69e8")
+		(uuid "fcd246b0-2294-4952-9437-e810ab77817a")
 		(effects
 			(font
 				(size 1 1)
@@ -106,7 +106,7 @@
 		(drill 1.04)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "749e7385-2c5b-4349-9360-88890c6d98c6")
+		(uuid "66c88a28-a0ef-4f71-b14c-3b1a668b7d9c")
 		(padstack
 			(mode front_inner_back)
 			(layer "Inner"
@@ -122,4 +122,15 @@
 		)
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/AC33154-1T--3DModel-STEP-1139842.STEP"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )
