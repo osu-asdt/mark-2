@@ -885,146 +885,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:R"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 2.032 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "R"
-				(at 0 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at -1.778 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "R res resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "R_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "R_0_1"
-				(rectangle
-					(start -1.016 -2.54)
-					(end 1.016 2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "R_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:R_Small"
 			(pin_numbers
 				(hide yes)
@@ -2388,9 +2248,19 @@
 		)
 		(uuid "8b11a8ed-ffd6-4c5a-a47e-3b3e5cb53a6d")
 	)
-	(text "Notes:\n\nVin: 3V-17V (Regulator Range)\n\nTODO:\nSelect D2/D4 Schottky diodes\nConnect VBAT_SENSE to MCU ADC"
+	(text "VSET mode, 2.5 MHz,\nno output discharge,\nauto PFM/PWM with AEE"
 		(exclude_from_sim no)
-		(at 30.48 49.53 0)
+		(at 144.018 130.556 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "31c57601-4b0c-4330-844e-f4714b0c24c9")
+	)
+	(text "3V-17V"
+		(exclude_from_sim no)
+		(at 155.956 39.624 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2399,6 +2269,28 @@
 			(justify left)
 		)
 		(uuid "83ea0ed9-660e-40d9-81c2-b4adbdf93fe4")
+	)
+	(text "-17V-17V"
+		(exclude_from_sim no)
+		(at 102.87 40.386 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1588)
+			)
+			(justify left)
+		)
+		(uuid "89865156-9257-49db-b474-dfff77ecd600")
+	)
+	(text "Internal divider set to 3.3V"
+		(exclude_from_sim no)
+		(at 207.772 135.382 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "ddf90ece-0fb0-4ea0-ae59-cda64920e66d")
 	)
 	(junction
 		(at 137.16 87.63)
@@ -2413,13 +2305,13 @@
 		(uuid "5a6f1519-8466-438e-b092-bf70ed5ab990")
 	)
 	(junction
-		(at 146.05 44.45)
+		(at 162.56 44.45)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7fa3775f-375f-4ea7-be4f-776f58b97067")
 	)
 	(junction
-		(at 140.97 44.45)
+		(at 157.48 44.45)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8330f038-7599-408d-828b-0403518ada35")
@@ -2455,7 +2347,7 @@
 		(uuid "e69dcc2c-f753-4f62-a00d-cadea3b2b4c7")
 	)
 	(junction
-		(at 125.73 54.61)
+		(at 142.24 54.61)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ea6306ef-ab3f-4497-a078-de0891f28501")
@@ -2470,7 +2362,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 44.45) (xy 140.97 54.61)
+			(xy 157.48 44.45) (xy 157.48 54.61)
 		)
 		(stroke
 			(width 0)
@@ -2530,7 +2422,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 57.15) (xy 125.73 54.61)
+			(xy 142.24 57.15) (xy 142.24 54.61)
 		)
 		(stroke
 			(width 0)
@@ -2660,7 +2552,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 54.61) (xy 125.73 52.07)
+			(xy 142.24 54.61) (xy 142.24 52.07)
 		)
 		(stroke
 			(width 0)
@@ -2670,7 +2562,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 54.61) (xy 138.43 54.61)
+			(xy 157.48 54.61) (xy 154.94 54.61)
 		)
 		(stroke
 			(width 0)
@@ -2690,7 +2582,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 44.45) (xy 146.05 44.45)
+			(xy 167.64 44.45) (xy 162.56 44.45)
 		)
 		(stroke
 			(width 0)
@@ -2700,7 +2592,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 44.45) (xy 146.05 44.45)
+			(xy 147.32 44.45) (xy 162.56 44.45)
 		)
 		(stroke
 			(width 0)
@@ -2720,7 +2612,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 43.18) (xy 151.13 44.45)
+			(xy 167.64 43.18) (xy 167.64 44.45)
 		)
 		(stroke
 			(width 0)
@@ -2780,7 +2672,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 54.61) (xy 125.73 54.61)
+			(xy 147.32 54.61) (xy 142.24 54.61)
 		)
 		(stroke
 			(width 0)
@@ -2790,7 +2682,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 44.45) (xy 119.38 44.45)
+			(xy 137.16 44.45) (xy 119.38 44.45)
 		)
 		(stroke
 			(width 0)
@@ -3078,7 +2970,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 125.73 64.77 0)
+		(at 142.24 62.23 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3089,7 +2981,7 @@
 		(fields_autoplaced yes)
 		(uuid "07f33b0b-b392-482f-ba86-2379b70e9043")
 		(property "Reference" "#PWR09"
-			(at 125.73 71.12 0)
+			(at 142.24 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3100,7 +2992,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 125.73 69.85 0)
+			(at 142.24 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3110,7 +3002,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 125.73 64.77 0)
+			(at 142.24 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3121,7 +3013,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 125.73 64.77 0)
+			(at 142.24 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3132,7 +3024,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 125.73 64.77 0)
+			(at 142.24 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3407,7 +3299,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:AO3401A")
-		(at 125.73 46.99 90)
+		(at 142.24 46.99 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3418,7 +3310,7 @@
 		(fields_autoplaced yes)
 		(uuid "342a19ba-ecb0-4b76-b001-9079c1414092")
 		(property "Reference" "Q1"
-			(at 125.73 38.1 90)
+			(at 142.24 38.1 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3428,7 +3320,7 @@
 			)
 		)
 		(property "Value" "AO3401A"
-			(at 125.73 40.64 90)
+			(at 142.24 40.64 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3438,7 +3330,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 127.635 41.91 0)
+			(at 144.145 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3451,7 +3343,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3401A.pdf"
-			(at 129.54 41.91 0)
+			(at 146.05 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3463,7 +3355,7 @@
 			)
 		)
 		(property "Description" "-4.0A Id, -30V Vds, P-Channel MOSFET, SOT-23"
-			(at 125.73 46.99 0)
+			(at 142.24 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3474,7 +3366,7 @@
 			)
 		)
 		(property "KLC_S4.2_DVDD" ""
-			(at 125.73 46.99 90)
+			(at 142.24 46.99 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3485,7 +3377,7 @@
 			)
 		)
 		(property "KLC_S4.2_VREG_LX" ""
-			(at 125.73 46.99 90)
+			(at 142.24 46.99 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3496,7 +3388,7 @@
 			)
 		)
 		(property "LCSC" "C15127"
-			(at 125.73 46.99 90)
+			(at 142.24 46.99 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3507,7 +3399,7 @@
 			)
 		)
 		(property "Digikey" ""
-			(at 125.73 46.99 90)
+			(at 142.24 46.99 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4297,8 +4189,101 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Small")
+		(at 142.24 59.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "92237ce8-3781-48e9-9140-4f0868af47f4")
+		(property "Reference" "R2"
+			(at 144.78 58.4199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "118k"
+			(at 144.78 60.9599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 142.24 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 142.24 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 142.24 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C46634397"
+			(at 142.24 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e0adc750-ee81-4017-874a-8d139ab52e8f")
+		)
+		(pin "2"
+			(uuid "049cbcea-a254-4c5a-bfa9-4b4ccda07a74")
+		)
+		(instances
+			(project "asdt-mark-2"
+				(path "/5368797f-237a-4d14-9f10-8bf9eb89d255/b5ca037a-4077-45e7-b3a7-62b31c79bcbc"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:D_Zener")
-		(at 134.62 54.61 180)
+		(at 151.13 54.61 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4309,7 +4294,7 @@
 		(fields_autoplaced yes)
 		(uuid "98fa6445-1bca-4678-84d2-ec6e417923bb")
 		(property "Reference" "D2"
-			(at 134.62 48.26 0)
+			(at 151.13 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4319,7 +4304,7 @@
 			)
 		)
 		(property "Value" "BZX584C10"
-			(at 134.62 50.8 0)
+			(at 151.13 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4329,7 +4314,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-523"
-			(at 134.62 54.61 0)
+			(at 151.13 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4340,7 +4325,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C22395577.pdf"
-			(at 134.62 54.61 0)
+			(at 151.13 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4351,7 +4336,7 @@
 			)
 		)
 		(property "Description" "Zener diode"
-			(at 134.62 54.61 0)
+			(at 151.13 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4362,7 +4347,7 @@
 			)
 		)
 		(property "Manufacturer" "R+0"
-			(at 134.62 54.61 0)
+			(at 151.13 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4373,7 +4358,7 @@
 			)
 		)
 		(property "KLC_S4.2_DVDD" ""
-			(at 134.62 54.61 0)
+			(at 151.13 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4384,7 +4369,7 @@
 			)
 		)
 		(property "KLC_S4.2_VREG_LX" ""
-			(at 134.62 54.61 0)
+			(at 151.13 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4395,7 +4380,7 @@
 			)
 		)
 		(property "LCSC" "C22395577"
-			(at 134.62 54.61 0)
+			(at 151.13 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4406,7 +4391,7 @@
 			)
 		)
 		(property "Digikey" ""
-			(at 134.62 54.61 0)
+			(at 151.13 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4640,134 +4625,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 125.73 60.96 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a61de613-df46-4826-8308-eb0764a6eabf")
-		(property "Reference" "R2"
-			(at 128.27 59.6899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "200k"
-			(at 128.27 62.2299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
-			(at 123.952 60.96 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 125.73 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 125.73 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.2_DVDD" ""
-			(at 125.73 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.2_VREG_LX" ""
-			(at 125.73 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C270357"
-			(at 125.73 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey" ""
-			(at 125.73 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "83cb89cb-e3de-454c-8d93-dfd4d66c2b19")
-		)
-		(pin "2"
-			(uuid "a27ae44d-cf65-48cc-bb25-d44970400eb8")
-		)
-		(instances
-			(project "asdt-mark-2"
-				(path "/5368797f-237a-4d14-9f10-8bf9eb89d255/b5ca037a-4077-45e7-b3a7-62b31c79bcbc"
-					(reference "R2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+BATT")
-		(at 151.13 43.18 0)
+		(at 167.64 43.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4778,7 +4637,7 @@
 		(fields_autoplaced yes)
 		(uuid "a6625b79-9d51-4737-936a-8ddf4f2ef157")
 		(property "Reference" "#PWR010"
-			(at 151.13 46.99 0)
+			(at 167.64 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4789,7 +4648,7 @@
 			)
 		)
 		(property "Value" "+BATT"
-			(at 151.13 38.1 0)
+			(at 167.64 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4799,7 +4658,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 151.13 43.18 0)
+			(at 167.64 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4810,7 +4669,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 151.13 43.18 0)
+			(at 167.64 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4821,7 +4680,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+BATT\""
-			(at 151.13 43.18 0)
+			(at 167.64 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5081,7 +4940,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 146.05 44.45 0)
+		(at 162.56 44.45 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -5092,7 +4951,7 @@
 		(dnp no)
 		(uuid "ca8cfd9b-811e-49a5-b59b-921c21be82a2")
 		(property "Reference" "#FLG01"
-			(at 146.05 42.545 0)
+			(at 162.56 42.545 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5103,7 +4962,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 143.51 43.1799 0)
+			(at 160.02 43.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5114,7 +4973,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 146.05 44.45 0)
+			(at 162.56 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5125,7 +4984,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 146.05 44.45 0)
+			(at 162.56 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5136,7 +4995,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 146.05 44.45 0)
+			(at 162.56 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
