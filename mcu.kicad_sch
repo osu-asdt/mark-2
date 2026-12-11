@@ -5482,6 +5482,16 @@
 		)
 		(uuid "018f4257-61e0-4a02-bc33-663792e0c27a")
 	)
+	(text "Reconfigure the SPI clock\npin to talk to LED"
+		(exclude_from_sim no)
+		(at 137.922 184.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "1c951ce9-4842-4035-8551-1d8b167d358f")
+	)
 	(text "RP2354: additional flash for datalogging\nRP2350: program storage flash"
 		(exclude_from_sim no)
 		(at 95.504 126.746 0)
@@ -17340,7 +17350,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TBD"
+		(property "Value" "16p"
 			(at 147.066 137.414 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17429,6 +17439,17 @@
 			)
 		)
 		(property "Digikey" ""
+			(at 143.51 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C3034518"
 			(at 143.51 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -18168,7 +18189,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TBD"
+		(property "Value" "16p"
 			(at 128.016 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18257,6 +18278,17 @@
 			)
 		)
 		(property "Digikey" ""
+			(at 124.46 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C3034518"
 			(at 124.46 132.08 0)
 			(hide yes)
 			(show_name no)

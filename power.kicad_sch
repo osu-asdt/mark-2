@@ -2235,19 +2235,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(rectangle
-		(start 29.464 33.528)
-		(end 75.438 70.358)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(fill
-			(type color)
-			(color 255 0 29 0.2509803922)
-		)
-		(uuid "8b11a8ed-ffd6-4c5a-a47e-3b3e5cb53a6d")
-	)
 	(text "VSET mode, 2.5 MHz,\nno output discharge,\nauto PFM/PWM with AEE"
 		(exclude_from_sim no)
 		(at 144.018 130.556 0)
