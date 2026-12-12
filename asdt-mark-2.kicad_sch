@@ -247,16 +247,6 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 87.63) (xy 166.37 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e985bd07-b84c-4a2d-b3dc-2a71e59e0219")
-	)
-	(wire
-		(pts
 			(xy 148.59 72.39) (xy 166.37 72.39)
 		)
 		(stroke
@@ -635,16 +625,6 @@
 				(justify right)
 			)
 		)
-		(pin "BARO_CS" input
-			(at 148.59 87.63 0)
-			(uuid "b4df7789-1278-414c-8f27-cf675564421b")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "GNSS_RESET" output
 			(at 148.59 69.85 0)
 			(uuid "616917a9-b704-4a5e-a748-4ecaf808ea69")
@@ -913,7 +893,7 @@
 	)
 	(sheet
 		(at 166.37 68.58)
-		(size 20.32 20.32)
+		(size 20.32 17.78)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -939,7 +919,7 @@
 			)
 		)
 		(property "Sheetfile" "sensors.kicad_sch"
-			(at 166.37 89.4846 0)
+			(at 166.37 86.9446 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -962,16 +942,6 @@
 		(pin "IMU_INT1" output
 			(at 166.37 83.82 180)
 			(uuid "8e50090c-5672-4f60-aaff-0ec0deea97a5")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "BARO_CS" input
-			(at 166.37 87.63 180)
-			(uuid "06770c9e-6d8d-48e0-98ee-9cf57e284204")
 			(effects
 				(font
 					(size 1.27 1.27)
