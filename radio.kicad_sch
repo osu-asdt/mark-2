@@ -1561,7 +1561,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
 			(at 190.5 91.948 90)
 			(hide yes)
 			(show_name no)

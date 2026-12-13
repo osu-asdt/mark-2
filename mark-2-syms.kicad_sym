@@ -30,7 +30,7 @@
 				(justify left top)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_RGB_5050-6"
+		(property "Footprint" "ASDT_Footprints:LED-587-2086-247F-3228"
 			(at 1.27 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -66,17 +66,6 @@
 			)
 		)
 		(property "ki_keywords" "RGB LED addressable 8bit pwm 5bit greyscale"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "LED*RGB*5050*"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
