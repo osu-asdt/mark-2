@@ -3227,6 +3227,41 @@
 		)
 		(uuid "fc39c344-bfb6-4d3a-b68d-9807ee5d6572")
 	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 220.98 130.81 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "68f4318e-4bfa-416a-9598-72e3e07dc26e")
+		(property "Netclass" "50"
+			(at 221.6785 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at -30.48 16.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_name "C_Small_1")
 		(lib_id "Device:C_Small")

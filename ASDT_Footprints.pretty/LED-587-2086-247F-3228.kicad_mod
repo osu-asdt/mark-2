@@ -7,7 +7,7 @@
 		(at 0 -2.5 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "1ca70a63-6ad7-4f25-b223-a1db578169d6")
+		(uuid "af9af06e-ccbf-460d-9185-bf706bf84de8")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,7 @@
 		(at 0 2.25 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "08f9d8e1-200a-41bb-9caa-61e484acaed5")
+		(uuid "6b247fb8-3aa3-4e64-b631-631af4493bce")
 		(effects
 			(font
 				(size 1 1)
@@ -32,7 +32,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "84d94b73-3d81-4ea1-ac52-4330866d1ddb")
+		(uuid "13e0a8b6-b7a8-4d49-88b3-3a19779b7dd9")
 		(effects
 			(font
 				(size 1 1)
@@ -45,7 +45,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "a2ecdf52-810c-484e-8640-0075ddfee077")
+		(uuid "56dfc2c7-5f44-448c-87bf-63b0018819bf")
 		(effects
 			(font
 				(size 1 1)
@@ -63,7 +63,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "84e53ada-6e0e-43ff-8a56-ef21952452ad")
+		(uuid "d94dbebd-c671-44de-a90b-bd6a60b3516f")
 	)
 	(fp_line
 		(start 1.75 -1.55)
@@ -73,7 +73,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "d6e9778a-9f8a-41ac-ab8a-ce16f7546358")
+		(uuid "b11c6e5f-fd68-43c6-8f99-9e6e1e9c6557")
 	)
 	(fp_line
 		(start 1.75 -1.25)
@@ -83,7 +83,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "a6590ae7-bc02-419f-a570-d623b48fd5c2")
+		(uuid "c60ad5f2-72ed-4085-9d8b-1d5b5eb4931a")
 	)
 	(fp_line
 		(start 1.75 1.25)
@@ -93,7 +93,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "67c834e6-cf41-4490-aa23-52883b7bc9c4")
+		(uuid "fc44d0db-d3cc-4c35-9815-07daadbef450")
 	)
 	(fp_line
 		(start 1.75 1.55)
@@ -103,7 +103,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "f514aa18-c5b8-4c69-bdca-a6ff027ef52c")
+		(uuid "2eedf050-24dc-49a9-b3ae-a66d5ea77437")
 	)
 	(fp_poly
 		(pts
@@ -115,7 +115,7 @@
 		)
 		(fill yes)
 		(layer "F.SilkS")
-		(uuid "ab278cd5-bfc0-4e05-aca0-655c067fd913")
+		(uuid "4166ee94-7200-4e95-a541-3e950e165857")
 	)
 	(fp_rect
 		(start -2.275 -1.65)
@@ -126,7 +126,7 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "7642f1af-a937-4db4-a591-82839b942127")
+		(uuid "998b099d-5e58-4457-813f-4f3bdfe3e211")
 	)
 	(fp_line
 		(start -1.15 -1.4)
@@ -136,7 +136,7 @@
 			(type default)
 		)
 		(layer "F.Fab")
-		(uuid "79bea30a-f197-4655-9982-11091fcec7bc")
+		(uuid "ad4fd39d-1eb6-41f2-a1e1-af8a6c9def91")
 	)
 	(fp_rect
 		(start -1.6 -1.4)
@@ -147,13 +147,13 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "e1e68913-f6b2-4841-b74f-5e4a8f948880")
+		(uuid "40f7c477-dfaa-46df-8973-5e75464f6751")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "0d6d10b1-e2e8-4cdf-b5d4-e2404b615720")
+		(uuid "7314b26e-ed44-41a1-b34e-0b2cc920de79")
 		(effects
 			(font
 				(size 1 1)
@@ -166,45 +166,45 @@
 		(size 1.2 0.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
-		(uuid "5ad60655-ea1d-459b-9664-a486daea8cdb")
+		(uuid "d499a647-15af-4378-ad35-4bb335ef4d34")
 	)
 	(pad "2" smd roundrect
 		(at -1.55 0)
 		(size 1.2 0.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
-		(uuid "990854de-6f50-4495-9627-e88d1aea31d8")
+		(uuid "7fa799bb-121e-434d-b566-53edeb48b84b")
 	)
 	(pad "3" smd roundrect
 		(at -1.55 0.85)
 		(size 1.2 0.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
-		(uuid "7d1aca2f-ed92-4730-8ee2-e5a372ea1504")
+		(uuid "2a02688b-1e9c-47b8-a3b5-fbedcebef408")
 	)
 	(pad "4" smd roundrect
 		(at 1.55 0.85)
 		(size 1.2 0.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
-		(uuid "0c11a438-b068-4557-a034-26f26a951963")
+		(uuid "1c7700b1-153f-4fb6-a44b-2f9b6ab999f6")
 	)
 	(pad "5" smd roundrect
 		(at 1.55 0)
 		(size 1.2 0.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
-		(uuid "2bcd11a4-4cf4-4105-8fb4-9578dfe35938")
+		(uuid "1c38f6f9-b145-4c84-a2bb-81a06dc01b70")
 	)
 	(pad "6" smd roundrect
 		(at 1.55 -0.85)
 		(size 1.2 0.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
-		(uuid "d8ba47c7-af72-4c0a-b578-81ed60148df2")
+		(uuid "34b54065-6c42-47e4-ad70-281168360f5e")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/3dmodels/led.step"
+	(model "${KIPRJMOD}/3dmodels/dialight-3228-6.step"
 		(offset
 			(xyz 0 0 0)
 		)
