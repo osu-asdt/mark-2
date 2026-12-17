@@ -4995,7 +4995,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MMC5633NJL"
+		(property "Value" "MMC5603NJ"
 			(at 190.5 72.3899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5030,6 +5030,17 @@
 			)
 		)
 		(property "Description" "3-axis AMR Magnetometer, 30 G, I2C & I3C  Interface, 2mG RMS, WLP-4"
+			(at 181.61 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C404328"
 			(at 181.61 71.12 0)
 			(hide yes)
 			(show_name no)

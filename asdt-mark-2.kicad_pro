@@ -76,7 +76,176 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "clearance|178900000|109040000|bb0fac4d-d5be-47a1-990d-14b244361050|c7ad4c5f-b987-41fb-9ca6-694bc7723db7",
+          ""
+        ],
+        [
+          "clearance|178900000|109050000|0c9cbf7d-a8fc-42ac-a511-c32270d90ad3|c7ad4c5f-b987-41fb-9ca6-694bc7723db7",
+          ""
+        ],
+        [
+          "clearance|178900000|109900000|9a4df7c2-ddda-4b15-9500-4259650de559|c7ad4c5f-b987-41fb-9ca6-694bc7723db7",
+          ""
+        ],
+        [
+          "clearance|178900000|110000000|c06783ed-d060-42cf-9371-d20c054d5aa0|c7ad4c5f-b987-41fb-9ca6-694bc7723db7",
+          ""
+        ],
+        [
+          "clearance|178900000|111800000|5405ea5b-6d71-4666-b72d-e4e95eb481e9|c7ad4c5f-b987-41fb-9ca6-694bc7723db7",
+          ""
+        ],
+        [
+          "clearance|178900000|113000000|6c7f9271-b53e-48b8-af19-f7c52c372d35|c7ad4c5f-b987-41fb-9ca6-694bc7723db7",
+          ""
+        ],
+        [
+          "clearance|178900000|113600000|c7ad4c5f-b987-41fb-9ca6-694bc7723db7|f6997267-bbd1-4acc-9c9c-cb85beede2e1",
+          ""
+        ],
+        [
+          "clearance|179306083|110240000|bed3a5e1-176f-4c83-a221-07f9d766df87|c7ad4c5f-b987-41fb-9ca6-694bc7723db7",
+          ""
+        ],
+        [
+          "clearance|180000000|107600000|ad5770c9-2fb1-4c94-b477-36408cce1792|c7ad4c5f-b987-41fb-9ca6-694bc7723db7",
+          ""
+        ],
+        [
+          "clearance|180046681|109855445|8846b13b-e38c-4222-8305-1f6b6608c4fc|c7ad4c5f-b987-41fb-9ca6-694bc7723db7",
+          ""
+        ],
+        [
+          "clearance|180580000|110720000|247371e3-5163-42a5-8302-23942f1ff92e|c7ad4c5f-b987-41fb-9ca6-694bc7723db7",
+          ""
+        ],
+        [
+          "clearance|181000000|107600000|c7ad4c5f-b987-41fb-9ca6-694bc7723db7|d6e87361-9887-41a4-9b1b-a6ccfd4c85a1",
+          ""
+        ],
+        [
+          "clearance|181850000|110100000|a1007744-dac4-41da-9f93-5b3ab9f2c1a8|c7ad4c5f-b987-41fb-9ca6-694bc7723db7",
+          ""
+        ],
+        [
+          "clearance|182060000|113600000|8328c307-923c-4ad2-b3c4-5c6fb9f22265|c7ad4c5f-b987-41fb-9ca6-694bc7723db7",
+          ""
+        ],
+        [
+          "clearance|182150000|112050000|7d0de316-d096-4e8a-b484-44350054ca5f|c7ad4c5f-b987-41fb-9ca6-694bc7723db7",
+          ""
+        ],
+        [
+          "clearance|182260000|107600000|c7ad4c5f-b987-41fb-9ca6-694bc7723db7|eb14ef3c-fed2-4b65-a2cc-8c5ad4d59b0f",
+          ""
+        ],
+        [
+          "clearance|182260000|107850000|38c47e99-8890-40c0-bee5-cf87224cce47|c7ad4c5f-b987-41fb-9ca6-694bc7723db7",
+          ""
+        ],
+        [
+          "clearance|182580000|113600000|254e070e-f344-45ef-a50d-3828e8e53e16|c7ad4c5f-b987-41fb-9ca6-694bc7723db7",
+          ""
+        ],
+        [
+          "clearance|182850000|112050000|1bf481ac-d675-433a-b842-c2b2fdb1b9d7|c7ad4c5f-b987-41fb-9ca6-694bc7723db7",
+          ""
+        ],
+        [
+          "clearance|183500000|107600000|969b8ba9-e0ee-4e87-8dc1-5bad61c11ff3|c7ad4c5f-b987-41fb-9ca6-694bc7723db7",
+          ""
+        ],
+        [
+          "clearance|184180000|110080776|0a9bf054-a3f9-4e08-b18b-bbeb5b9a2139|c7ad4c5f-b987-41fb-9ca6-694bc7723db7",
+          ""
+        ],
+        [
+          "clearance|184180000|111200000|c7ad4c5f-b987-41fb-9ca6-694bc7723db7|e625e470-83cf-431a-af78-6422bf69647a",
+          ""
+        ],
+        [
+          "clearance|184848883|111085280|c7ad4c5f-b987-41fb-9ca6-694bc7723db7|eabf50fc-4960-4595-b8a8-f70fa18cfeb4",
+          ""
+        ],
+        [
+          "clearance|184870000|113600000|c7ad4c5f-b987-41fb-9ca6-694bc7723db7|d867cb3d-d7d1-4411-a31e-779a6df73a11",
+          ""
+        ],
+        [
+          "clearance|184900000|107600000|c7ad4c5f-b987-41fb-9ca6-694bc7723db7|dfb39248-1d61-4732-ba23-3edb483faf99",
+          ""
+        ],
+        [
+          "clearance|184900000|107967292|24677fc9-95c0-4be0-a2fb-32f941cbad3b|c7ad4c5f-b987-41fb-9ca6-694bc7723db7",
+          ""
+        ],
+        [
+          "clearance|184900000|110240000|7f63fc2f-f27f-405b-8fb6-3ea3d6b16db2|c7ad4c5f-b987-41fb-9ca6-694bc7723db7",
+          ""
+        ],
+        [
+          "clearance|184900000|112435941|05eb5820-9f3e-4fab-b8e2-66c54a3b323b|c7ad4c5f-b987-41fb-9ca6-694bc7723db7",
+          ""
+        ],
+        [
+          "clearance|184900000|112450000|c01f28ee-2322-49f8-bb2e-f036837fe307|c7ad4c5f-b987-41fb-9ca6-694bc7723db7",
+          ""
+        ],
+        [
+          "clearance|184900000|113600000|b1decbdd-7d1c-4cd0-af70-c87cd83efa52|c7ad4c5f-b987-41fb-9ca6-694bc7723db7",
+          ""
+        ],
+        [
+          "courtyards_overlap|186405000|84305000|bf75211b-ab56-4808-95d1-b77ce109762f|c3a120bf-f6f7-45f1-bb44-b4dcc8f1cacb",
+          "Well away from the actual connector"
+        ],
+        [
+          "courtyards_overlap|189795000|138078001|5198f57d-3615-4fe5-9703-d4b943a733ac|f62666f8-7135-4945-9f2d-7537b2d83518",
+          "It's a testpoint"
+        ],
+        [
+          "hole_clearance|178518514|117827672|3635cce0-b55e-4621-be0a-dc335abb8db3|6893574b-65ad-49ec-a7e4-232c26fa318b",
+          "Tested on previous board"
+        ],
+        [
+          "hole_clearance|178518514|117827672|6c63e1d4-7641-4a40-82d5-4ebbd39a2b0f|6893574b-65ad-49ec-a7e4-232c26fa318b",
+          "Tested on previous board"
+        ],
+        [
+          "hole_clearance|178518514|123927672|aa73f65b-48ec-4946-83fa-47463341b9b7|e5d13870-7f29-4c03-acda-8c2377984e76",
+          "Tested on previous board"
+        ],
+        [
+          "hole_clearance|178518514|123927672|f5e5c53f-5ff4-4e7b-bced-ac060758f327|e5d13870-7f29-4c03-acda-8c2377984e76",
+          "Tested on previous board"
+        ],
+        [
+          "npth_inside_courtyard|177868514|117987672|6893574b-65ad-49ec-a7e4-232c26fa318b|4abca416-1102-48d5-bcc5-952f06da2be6",
+          "Doesn't go all the way through"
+        ],
+        [
+          "npth_inside_courtyard|177868514|123767672|e5d13870-7f29-4c03-acda-8c2377984e76|4abca416-1102-48d5-bcc5-952f06da2be6",
+          "Doesn't go all the way through"
+        ],
+        [
+          "npth_inside_courtyard|186750000|84950000|fdb194eb-ba99-49df-a402-a01b8b04e0c2|bf75211b-ab56-4808-95d1-b77ce109762f",
+          "Well away from the actual connector"
+        ],
+        [
+          "npth_inside_courtyard|189450000|138050000|4fb1d24a-53ea-495a-996f-b2257ecf05d3|5198f57d-3615-4fe5-9703-d4b943a733ac",
+          "It's a testpoint"
+        ],
+        [
+          "pth_inside_courtyard|178388514|116557672|edf3db62-8166-48de-b4e8-31f1ef397901|4abca416-1102-48d5-bcc5-952f06da2be6",
+          "Doesn't go all the way through"
+        ],
+        [
+          "pth_inside_courtyard|178388514|125197672|7d80cb82-8358-4fde-a2e1-dfd0c16f1b8a|4abca416-1102-48d5-bcc5-952f06da2be6",
+          "Doesn't go all the way through"
+        ]
+      ],
       "meta": {
         "version": 2
       },

@@ -14961,6 +14961,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C49234121"
+			(at 68.58 109.22 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "c6dade21-b907-41c3-a579-e6327fa1f4da")
 		)
@@ -17447,7 +17458,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
+		(property "Footprint" "Connector_USB:USB_C_Receptacle_G-Switch_GT-USB-7010ASV"
 			(at 33.02 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -18820,6 +18831,17 @@
 			)
 		)
 		(property "Digikey" ""
+			(at 54.61 109.22 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C49234121"
 			(at 54.61 109.22 90)
 			(hide yes)
 			(show_name no)
