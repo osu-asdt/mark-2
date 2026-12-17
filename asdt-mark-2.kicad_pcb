@@ -8239,7 +8239,7 @@
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "5ffe4e40-ed30-4f2a-85db-32e8ca0b762a")
-		(at 140.55 65.5)
+		(at 153.85 78.25)
 		(descr "Fiducial, circular marking, 1mm bare copper, 2mm soldermask opening (Level A)")
 		(tags "fiducial")
 		(property "Reference" "REF**"
@@ -8349,7 +8349,7 @@
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "63da7b14-8c2b-4d6a-955c-78e1c4c55e81")
-		(at 140.55 163.1)
+		(at 153.85 140.25)
 		(descr "Fiducial, circular marking, 1mm bare copper, 2mm soldermask opening (Level A)")
 		(tags "fiducial")
 		(property "Reference" "REF**"
@@ -9087,7 +9087,7 @@
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "692b6b06-6bb2-42f7-817a-6f9bf17c3b61")
-		(at 226.05 163.1)
+		(at 213.85 140.25)
 		(descr "Fiducial, circular marking, 1mm bare copper, 2mm soldermask opening (Level A)")
 		(tags "fiducial")
 		(property "Reference" "REF**"
@@ -19777,14 +19777,14 @@
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "d7e533bb-3b26-425d-bbce-074d192bc6f7")
-		(at 226.05 65.5)
+		(at 213.85 78.25)
 		(descr "Fiducial, circular marking, 1mm bare copper, 2mm soldermask opening (Level A)")
 		(tags "fiducial")
 		(property "Reference" "REF**"
 			(at 0 -1.95 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "7af0f36d-c72e-45ea-a341-611aba640126")
+			(uuid "448c4aba-abfc-4ecb-8ef4-aa7ab0e50bf0")
 			(effects
 				(font
 					(size 1 1)
@@ -19795,7 +19795,7 @@
 		(property "Value" "Fiducial_1mm_Mask2mm"
 			(at 0 1.95 0)
 			(layer "F.Fab")
-			(uuid "e8dac128-a466-4019-97df-4f3ebf0e736b")
+			(uuid "ee515100-cad8-4ddd-bfb2-60d015675288")
 			(effects
 				(font
 					(size 1 1)
@@ -19807,7 +19807,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a4c24ca9-3600-420a-b0ea-6be2589cf1d1")
+			(uuid "7bfe06c2-c9ca-4ec6-b07b-f25e8aeede74")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19818,7 +19818,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "48a8ab43-1f31-4755-b19a-b635a65b615f")
+			(uuid "6ce59b68-7848-4259-af32-6b6bb56192be")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29479,8 +29479,8 @@
 		(uuid "b9b3248f-f084-4e34-8991-39d4410efbec")
 	)
 	(gr_rect
-		(start 135.55 60.5)
-		(end 231.05 168.1)
+		(start 148.85 73.25)
+		(end 218.85 145.25)
 		(radius 2)
 		(stroke
 			(width 0.05)
